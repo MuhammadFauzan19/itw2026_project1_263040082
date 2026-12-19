@@ -1,11 +1,130 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Muhammad Fauzan 263040082</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Muhammad Fauzan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+  <!-- NAVIGASI -->
+  <header class="nav">
+    <a class="brand" href="#home">mfzan.</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="label">Hey Yoww, Welcome to my portfolio!</p>
+        <h1>Muhammad<br>Fauzan<span class="dot">.</span></h1>
+        <p class="typing">Informatics student.</p>
+        <p class="lead">"Rasa ingin tahu yang berubah menjadi eksekusi nyata."</p>
+        <a class="btn yellow" href="#projects">Lihat Proyek ↓</a>
+        <a class="btn" href="#contact">Hubungi Saya</a>
+      </div>
+
+      <div class="hero-visual">
+        <div class="photo"><img src="img/myphotoporto.jpeg" alt="Foto"></div>
+        <span class="sticker s1">Kreatif</span>
+        <span class="sticker s2">Karya</span>
+        <span class="sticker s3">Mahasiswa ✦</span>
+      </div>
+    </section>
+
+    <!-- PITA BERJALAN -->
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>✦ HTML ✦ CSS ✦ BASIS DATA ✦ SCRATCH ✦ BERPIKIR KOMPUTASI ✦ DESAIN ✦ HTML ✦ CSS ✦ BASIS DATA ✦ SCRATCH ✦ BERPIKIR KOMPUTASI ✦ DESAIN </span>
+      </div>
+    </div>
+
+    <!-- TENTANG -->
+    <section id="about" class="section">
+      <h2 class="title"><span>01</span> About me </h2>
+      <div class="about">
+        <div class="box">
+          <p>Saya mahasiswa <strong>Teknik Informatika</strong> di <strong>Universitas Pasundan</strong>. Saat ini saya sedang belajar dasar web: HTML untuk struktur dan CSS untuk tampilan.</p>
+        </div>
+        <div class="box pink">
+          <p>Di luar kelas, saya suka bermain game dan mencoba hal baru. Saya percaya belajar paling cepat lewat membuat proyek nyata.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILL -->
+    <section id="skills" class="section dark">
+      <h2 class="title"><span>02</span> Skills</h2>
+      <ul class="chips">
+        <li class="c1">HTML</li>
+        <li class="c2">CSS</li>
+        <li class="c3">Basis Data</li>
+        <li class="c4">ERD</li>
+        <li class="c1">Scratch</li>
+        <li class="c2">Berpikir Komputasi</li>
+        <li class="c3">Kerja Tim</li>
+        <li class="c4">Visual Paradigm</li>
+      </ul>
+    </section>
+
+    <!-- PROYEK -->
+    <section id="projects" class="section">
+      <h2 class="title"><span>03</span> Projects</h2>
+      <div class="grid">
+
+        <article class="card">
+          <div class="thumb t1">Game</div>
+          <h3>Game Edukasi Scratch</h3>
+          <p>Game bertema masalah kota Bandung untuk melatih berpikir komputasi.</p>
+          <p class="tag">Scratch · Edukasi</p>
+          <p><strong>Peran:</strong> [isi perananmu]</p>
+          <a href="#">Lihat proyek →</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb t2">ERD</div>
+          <h3>ERD Perusahaan Ritel</h3>
+          <p>Perancangan ERD logical untuk studi kasus ritel di Visual Paradigm.</p>
+          <p class="tag">Database · ERD</p>
+          <p><strong>Peran:</strong> [isi perananmu]</p>
+          <a href="#">Lihat proyek →</a>
+        </article>
+
+        <article class="card">
+          <div class="thumb t3">Web</div>
+          <h3>Web Portofolio</h3>
+          <p>Website portofolio pribadi bergaya neo-brutalism, murni HTML dan CSS.</p>
+          <p class="tag">HTML · CSS</p>
+          <p><strong>Peran:</strong> Individu</p>
+          <a href="#">Lihat proyek →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="contact" class="section contact">
+      <h2 class="title"><span>04</span> Ayo Ngobrol!</h2>
+      <p>Punya ide, pertanyaan, atau ajakan kolaborasi?</p>
+      <div class="links">
+        <a class="btn yellow" href="mailto:mochfauzan433@gmail.com">Email</a>
+        <a class="btn" href="https://github.com/MuhammadFauzan19" target="_blank">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/username" target="_blank">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>&copy; 2026 mfzan. All rights reserved.</footer>
+
 </body>
 </html>
