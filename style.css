@@ -83,3 +83,12 @@ a {
 .btn.yellow { 
   background: var(--yellow); 
 }
+
+footer {
+  background: var(--ink); 
+  color: var(--paper); 
+  text-align: center;
+  padding: 20px; 
+  font-family: 'Space Mono', monospace; 
+  font-size: .85rem;
+}
