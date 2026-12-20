@@ -62,3 +62,14 @@ a {
   background: var(--ink); 
   color: var(--yellow); 
 }
+
+.btn {
+  display: inline-block; 
+  margin: 8px 10px 0 0; 
+  padding: 12px 22px;
+  background: #fff; 
+  border: var(--border); 
+  box-shadow: var(--shadow);
+  font-weight: 700; 
+  text-decoration: none;
+}
