@@ -43,3 +43,10 @@ a {
   background: var(--yellow);
   border-bottom: var(--border);
 }
+
+.brand { 
+    font-family: 'Space Mono', monospace; 
+    font-weight: 700; 
+    font-size: 1.75rem;
+    text-decoration: none;
+}
