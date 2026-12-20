@@ -72,4 +72,14 @@ a {
   box-shadow: var(--shadow);
   font-weight: 700; 
   text-decoration: none;
+   transition: transform .15s, box-shadow .15s;
+}
+
+.btn:hover { 
+  transform: translate(4px, 4px); 
+  box-shadow: 2px 2px 0 var(--ink); 
+}
+
+.btn.yellow { 
+  background: var(--yellow); 
 }
