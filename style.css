@@ -103,6 +103,17 @@ a {
   font-size: 1.2rem;
 }
 
+.hero h1 {
+  font-size: clamp(3rem, 11vw, 6.5rem); 
+  line-height: 1; 
+  margin: 8px 0 18px;
+  text-shadow: 4px 4px 0 var(--pink);
+}
+
+.dot { 
+  color: var(--blue); 
+}
+
 footer {
   background: var(--ink); 
   color: var(--paper); 
