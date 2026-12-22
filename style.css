@@ -122,6 +122,27 @@ a {
   font-style: italic;
 }
 
+.hero-visual { 
+  position: relative; 
+  flex: 0 1 320px; 
+  margin: 0 auto; 
+}
+
+.photo {
+  width: 280px; 
+  height: 340px; 
+  margin: 0 auto;
+  display: grid; 
+  place-items: center; 
+  text-align: center;
+  background: var(--blue); 
+  border: var(--border); 
+  box-shadow: 10px 10px 0 var(--ink);
+  font-weight: 700; 
+  font-size: 1.6rem;
+  transform: rotate(3deg);
+}
+
 footer {
   background: var(--ink); 
   color: var(--paper); 
