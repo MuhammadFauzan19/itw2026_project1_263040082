@@ -149,6 +149,23 @@ a {
   object-fit: cover; 
 }
 
+.sticker {
+  position: absolute; 
+  padding: 6px 14px; 
+  border: var(--border);
+  font-family: 'Space Mono', monospace; 
+  font-weight: 700;
+  animation: melayang 3s ease-in-out infinite alternate;
+}
+
+.s1 { 
+  top: -14px; 
+  left: -10px; 
+  background: var(--yellow); 
+  transform: rotate(-8deg); 
+}
+
+
 footer {
   background: var(--ink); 
   color: var(--paper); 
