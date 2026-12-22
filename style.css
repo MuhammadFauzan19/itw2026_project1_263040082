@@ -165,6 +165,21 @@ a {
   transform: rotate(-8deg); 
 }
 
+.s2 { 
+  bottom: 50px; 
+  right: -14px; 
+  background: var(--pink); 
+  transform: rotate(6deg); 
+  animation-delay: .8s; 
+}
+.s3 { 
+  bottom: -16px; 
+  left: 10px; 
+  background: var(--green); 
+  transform: rotate(-3deg); 
+  animation-delay: 1.6s; 
+}
+@keyframes melayang { to { translate: 0 -10px; } }
 
 footer {
   background: var(--ink); 
