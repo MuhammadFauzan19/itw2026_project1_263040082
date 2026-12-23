@@ -181,6 +181,27 @@ a {
 }
 @keyframes melayang { to { translate: 0 -10px; } }
 
+.marquee {
+  overflow: hidden; 
+  background: var(--ink); 
+  color: var(--yellow);
+  border-block: var(--border); 
+  padding: 10px 0;
+}
+
+.marquee-track { 
+  display: flex; 
+  width: max-content; 
+  animation: geser 25s linear infinite; 
+}
+
+.marquee-track span { 
+  white-space: pre; 
+  font-family: 'Space Mono', monospace; 
+  font-weight: 700; 
+}
+@keyframes geser { to { transform: translateX(-50%); } }
+
 footer {
   background: var(--ink); 
   color: var(--paper); 
