@@ -181,26 +181,54 @@ a {
 }
 @keyframes melayang { to { translate: 0 -10px; } }
 
-.marquee {
-  overflow: hidden; 
+.section { 
+  padding: 80px 5%; 
+  background: var(--green); 
+  color: var(--ink); 
+  border-top: var(--border); 
+}
+
+.section.dark { 
   background: var(--ink); 
-  color: var(--yellow);
-  border-block: var(--border); 
-  padding: 10px 0;
+  color: var(--paper); 
 }
 
-.marquee-track { 
-  display: flex; 
-  width: max-content; 
-  animation: geser 25s linear infinite; 
+.title { 
+  font-size: clamp(1.8rem, 5vw, 2.6rem); 
+  margin-bottom: 36px; 
 }
 
-.marquee-track span { 
-  white-space: pre; 
+.title span {
+  display: inline-block; 
+  margin-right: 10px; 
+  padding: 0 10px;
+  background: var(--pink); 
+  color: var(--ink); 
+  border: var(--border);
   font-family: 'Space Mono', monospace; 
-  font-weight: 700; 
+  font-size: .6em; 
+  vertical-align: middle;
 }
-@keyframes geser { to { transform: translateX(-50%); } }
+
+.about { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+  gap: 24px; 
+  max-width: 900px; 
+}
+
+.box { 
+  background: #fff; 
+  border: var(--border); 
+  box-shadow: var(--shadow); 
+  padding: 24px; 
+}
+
+.box.pink { 
+  background: var(--pink); 
+  transform: rotate(-1deg); 
+}
+
 
 footer {
   background: var(--ink); 
