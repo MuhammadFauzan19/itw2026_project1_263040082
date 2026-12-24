@@ -16,7 +16,7 @@
 
 html { 
   scroll-behavior: smooth; 
-  scroll-padding-top: 80px; 
+  scroll-padding-top: 50px; 
 }
 
 body {
@@ -227,6 +227,89 @@ a {
 .box.pink { 
   background: var(--pink); 
   transform: rotate(-1deg); 
+}
+
+.box:hover{ 
+  transform: translate(-4px, -4px) rotate(-1deg); 
+  box-shadow: 10px 10px 0 var(--ink); ; 
+}
+
+.chips { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 14px; 
+  list-style: none; 
+}
+
+.chips li {
+  padding: 10px 20px; 
+  color: var(--ink); 
+  font-weight: 700;
+  border: 3px solid var(--paper); 
+  box-shadow: 5px 5px 0 var(--paper);
+  transition: transform .2s;
+}
+
+.chips li:hover { 
+  transform: rotate(-4deg) scale(1.08); 
+}
+
+.c1 { background: var(--yellow); } 
+.c2 { background: var(--pink); }
+.c3 { background: var(--blue); } 
+.c4 { background: var(--green); }
+
+.projects { 
+  background: var(--paper);
+}
+
+.grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); 
+  gap: 30px; 
+}
+
+.card {
+  background: #fff; 
+  border: var(--border); 
+  box-shadow: var(--shadow); 
+  padding: 18px;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.card:hover { 
+  transform: translate(-4px, -4px) rotate(-1deg); 
+  box-shadow: 10px 10px 0 var(--ink); 
+}
+
+.thumb {
+  width: 100%;
+  height: 170px;
+  overflow: hidden; 
+  display: grid; 
+  place-items: center; 
+  margin-bottom: 14px;
+  border: var(--border); 
+  font-size: 2rem; 
+  font-weight: 700;
+}
+
+.thumb img { 
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; 
+}
+
+.card h3 { margin: 6px; }
+.card p { margin-bottom: 8px; 
+  font-size: 14px; 
+}
+.card a { font-weight: 700;}
+
+.tag { 
+  font-family: 'Space Mono', monospace; 
+  font-weight: 700; 
+  color: #b0215e; 
 }
 
 
