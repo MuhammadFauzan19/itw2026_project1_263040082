@@ -339,7 +339,7 @@ a {
   width: 100%; 
   margin-bottom: 18px; 
   padding: 12px;
-  font-family: inherit; 
+  font-family: 'Space Grotesk', sans-serif; 
   font-size: 1rem;
   background: var(--paper); 
   border: var(--border);
@@ -354,7 +354,7 @@ a {
 
 .form button { 
   cursor: pointer; 
-  font-family: inherit; 
+  font-family: 'Space Grotesk', sans-serif; 
   font-size: 1rem; 
   margin: 0; 
 }
